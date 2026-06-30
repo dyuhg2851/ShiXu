@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>拾序 - UI设计作品集</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'gray-950': '#0a0a0a',
+            'gray-900': '#111111',
+            'gray-800': '#222222',
+            'gray-700': '#333333',
+            'gray-600': '#444444',
+            'gray-500': '#666666',
+            'gray-400': '#999999',
+            'gray-300': '#cccccc',
+            'gray-200': '#e5e5e5',
+            'gray-100': '#f5f5f5',
+          },
+          fontFamily: {
+            sans: ['Inter', 'PingFang SC', 'Microsoft YaHei', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .copy-toast {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #111;
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 4px;
+      font-size: 14px;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+      z-index: 1000;
+    }
+    .copy-toast.show {
+      opacity: 1;
+      visibility: visible;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-900 font-sans antialiased">
+  <div id="copyToast" class="copy-toast">已复制到剪贴板</div>
+
+  <section class="min-h-screen flex items-center justify-center px-6 py-20">
+    <div class="max-w-4xl mx-auto text-center">
+      <h1 class="text-5xl md:text-6xl font-light tracking-tight mb-6 text-gray-900">拾序</h1>
+      <p class="text-lg text-gray-500 font-light leading-relaxed max-w-xl mx-auto">
+        借一纸塔罗，拾起生活时序
+      </p>
+      <div class="mt-12 flex justify-center gap-8">
+        <a href="#intro" class="text-sm text-gray-500 hover:text-gray-900 transition-colors duration-300">向下探索</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-2xl font-light tracking-wide mb-12">About Me</h2>
+      <div class="flex flex-col md:flex-row items-center gap-12 justify-between">
+        <div class="w-40">
+          <div class="aspect-[3/4] bg-gray-200 overflow-hidden">
+            <img src="" alt="自我介绍照片" class="w-full h-full object-cover" />
+            <!-- 替换为你的自我介绍照片URL -->
+          </div>
+        </div>
+        <div class="space-y-4">
+          <div class="flex items-center gap-4">
+            <span class="text-gray-500 text-sm w-24">姓名：</span>
+            <span class="text-gray-900">王芊芊</span>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="text-gray-500 text-sm w-24">年龄：</span>
+            <span class="text-gray-900">20</span>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="text-gray-500 text-sm w-24">专业：</span>
+            <span class="text-gray-900">视觉传达设计</span>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="text-gray-500 text-sm w-24">Tel：</span>
+            <span class="text-gray-900">15559010940</span>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="text-gray-500 text-sm w-24">E-mail：</span>
+            <span class="text-gray-900">2442988873@qq.com</span>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="text-gray-500 text-sm w-24">技能：</span>
+            <span class="text-gray-900">AI PS</span>
+          </div>
+        </div>
+        <div class="mt-8 max-w-2xl">
+          <p class="text-gray-500 text-sm leading-relaxed">
+            <span class="text-gray-700 font-medium">自我评述：</span>
+            在自身专业的知识和软件都熟练掌握的前提下，自学CSS编程，懂得一些前端基础代码，做过一些网页的消息气泡和界面CSS美化。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="icon" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-2xl font-light tracking-wide mb-4">APP图标</h2>
+        <div class="w-12 h-px bg-gray-300 mx-auto"></div>
+      </div>
+      <div class="flex justify-center">
+        <div class="w-40 h-40 bg-gray-200 rounded-3xl flex items-center justify-center">
+          <img src="" alt="App图标" class="w-32 h-32 object-contain" />
+          <!-- 替换为你的App图标URL -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="concept" class="py-24 px-6 bg-gray-900">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-2xl font-light tracking-wide mb-4 text-white">设计理念</h2>
+        <div class="w-12 h-px bg-gray-700 mx-auto"></div>
+      </div>
+      <div class="max-w-2xl mx-auto">
+        <p class="text-gray-400 text-lg leading-relaxed text-center">
+          拾序，意为整理秩序。在信息爆炸的时代，我们致力于通过简洁的设计语言，帮助用户在繁杂中找到秩序，享受轻松愉悦的使用体验。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="framework" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-2xl font-light tracking-wide mb-4">功能框架</h2>
+        <div class="w-12 h-px bg-gray-300 mx-auto"></div>
+      </div>
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="bg-white p-8 border border-gray-200 text-center">
+          <div class="w-16 h-16 bg-gray-200 mx-auto mb-4 rounded-lg flex items-center justify-center">
+            <span class="text-gray-500 text-xl">01</span>
+          </div>
+          <h3 class="text-sm font-medium mb-2">核心功能</h3>
+          <p class="text-gray-500 text-xs">任务管理与日程规划</p>
+        </div>
+        <div class="bg-white p-8 border border-gray-200 text-center">
+          <div class="w-16 h-16 bg-gray-200 mx-auto mb-4 rounded-lg flex items-center justify-center">
+            <span class="text-gray-500 text-xl">02</span>
+          </div>
+          <h3 class="text-sm font-medium mb-2">数据统计</h3>
+          <p class="text-gray-500 text-xs">可视化进度与成果</p>
+        </div>
+        <div class="bg-white p-8 border border-gray-200 text-center">
+          <div class="w-16 h-16 bg-gray-200 mx-auto mb-4 rounded-lg flex items-center justify-center">
+            <span class="text-gray-500 text-xl">03</span>
+          </div>
+          <h3 class="text-sm font-medium mb-2">社交协作</h3>
+          <p class="text-gray-500 text-xs">团队共享与互动</p>
+        </div>
+        <div class="bg-white p-8 border border-gray-200 text-center">
+          <div class="w-16 h-16 bg-gray-200 mx-auto mb-4 rounded-lg flex items-center justify-center">
+            <span class="text-gray-500 text-xl">04</span>
+          </div>
+          <h3 class="text-sm font-medium mb-2">个性化</h3>
+          <p class="text-gray-500 text-xs">主题定制与偏好设置</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="keywords" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-2xl font-light tracking-wide mb-4">产品关键词</h2>
+        <div class="w-12 h-px bg-gray-300 mx-auto"></div>
+      </div>
+      <div class="flex flex-wrap justify-center gap-4">
+        <span class="px-6 py-2 bg-gray-200 text-gray-600 text-sm">简洁</span>
+        <span class="px-6 py-2 bg-gray-200 text-gray-600 text-sm">高效</span>
+        <span class="px-6 py-2 bg-gray-200 text-gray-600 text-sm">优雅</span>
+        <span class="px-6 py-2 bg-gray-200 text-gray-600 text-sm">易用</span>
+        <span class="px-6 py-2 bg-gray-200 text-gray-600 text-sm">专注</span>
+        <span class="px-6 py-2 bg-gray-200 text-gray-600 text-sm">可靠</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="py-24 px-6 bg-gray-900">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-2xl font-light tracking-wide mb-4 text-white">主要卖点</h2>
+        <div class="w-12 h-px bg-gray-700 mx-auto"></div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="group">
+          <div class="aspect-[9/16] bg-gray-800 overflow-hidden mb-4">
+            <img src="" alt="卖点1" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            <!-- 替换为卖点1图片URL -->
+          </div>
+          <h3 class="text-white text-sm font-medium">卖点一</h3>
+        </div>
+        <div class="group">
+          <div class="aspect-[9/16] bg-gray-800 overflow-hidden mb-4">
+            <img src="" alt="卖点2" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            <!-- 替换为卖点2图片URL -->
+          </div>
+          <h3 class="text-white text-sm font-medium">卖点二</h3>
+        </div>
+        <div class="group">
+          <div class="aspect-[9/16] bg-gray-800 overflow-hidden mb-4">
+            <img src="" alt="卖点3" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            <!-- 替换为卖点3图片URL -->
+          </div>
+          <h3 class="text-white text-sm font-medium">卖点三</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screens" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-2xl font-light tracking-wide mb-4">其他页面展示</h2>
+        <div class="w-12 h-px bg-gray-300 mx-auto"></div>
+      </div>
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="group">
+          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
+            <img src="" alt="页面1" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            <!-- 替换为页面1图片URL -->
+          </div>
+        </div>
+        <div class="group">
+          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
+            <img src="" alt="页面2" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            <!-- 替换为页面2图片URL -->
+          </div>
+        </div>
+        <div class="group">
+          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
+            <img src="" alt="页面3" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            <!-- 替换为页面3图片URL -->
+          </div>
+        </div>
+        <div class="group">
+          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
+            <img src="" alt="页面4" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            <!-- 替换为页面4图片URL -->
+          </div>
+        </div>
+        <div class="group">
+          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
+            <img src="" alt="页面5" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            <!-- 替换为页面5图片URL -->
+          </div>
+        </div>
+        <div class="group">
+          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
+            <img src="" alt="页面6" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            <!-- 替换为页面6图片URL -->
+          </div>
+        </div>
+        <div class="group">
+          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
+            <img src="" alt="页面7" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            <!-- 替换为页面7图片URL -->
+          </div>
+        </div>
+        <div class="group">
+          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
+            <img src="" alt="页面8" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            <!-- 替换为页面8图片URL -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-16 px-6 border-t border-gray-200">
+    <div class="max-w-6xl mx-auto text-center">
+      <h3 class="text-xl font-medium mb-8">联系方式</h3>
+      <div class="space-y-4">
+        <div class="flex items-center justify-center gap-3">
+          <span class="text-gray-500 text-sm">QQ:</span>
+          <button onclick="copyText('2442988873')" class="text-gray-900 text-sm hover:text-gray-600 transition-colors cursor-pointer">2442988873</button>
+        </div>
+        <div class="flex items-center justify-center gap-3">
+          <span class="text-gray-500 text-sm">邮箱:</span>
+          <button onclick="copyText('2442988873@qq.com')" class="text-gray-900 text-sm hover:text-gray-600 transition-colors cursor-pointer">2442988873@qq.com</button>
+        </div>
+        <div class="flex items-center justify-center gap-3">
+          <span class="text-gray-500 text-sm">电话:</span>
+          <button onclick="copyText('15559010940')" class="text-gray-900 text-sm hover:text-gray-600 transition-colors cursor-pointer">15559010940</button>
+        </div>
+      </div>
+      <div class="mt-12 text-gray-500 text-sm">拾序 · 2026</div>
+    </div>
+  </footer>
+
+  <script>
+    function copyText(text) {
+      navigator.clipboard.writeText(text).then(function() {
+        var toast = document.getElementById('copyToast');
+        toast.classList.add('show');
+        setTimeout(function() {
+          toast.classList.remove('show');
+        }, 3000);
+      }, function(err) {
+        console.error('复制失败:', err);
+      });
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth',
+        });
+      });
+    });
+  </script>
+</body>
+</html>
