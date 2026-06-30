@@ -29,6 +29,23 @@
     };
   </script>
   <style>
+    [id] {
+      scroll-margin-top: 2rem;
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(0.95); }
+    }
+    @keyframes blink {
+      0%, 100% { border-color: transparent; }
+      50% { border-color: #666; }
+    }
+    .typewriter {
+      overflow: hidden;
+      border-right: 1px solid #666;
+      white-space: nowrap;
+      animation: blink 0.8s step-end infinite;
+    }
     .copy-toast {
       position: fixed;
       top: 20px;
@@ -50,148 +67,168 @@
     }
   </style>
 </head>
-<body class="bg-gray-100 text-gray-900 font-sans antialiased">
+<body class="bg-white text-gray-900 font-sans antialiased">
   <div id="copyToast" class="copy-toast">已复制到剪贴板</div>
 
   <section class="min-h-screen flex items-center justify-center px-6 py-20">
     <div class="max-w-4xl mx-auto text-center">
-      <h1 class="text-5xl md:text-6xl font-light tracking-tight mb-6 text-gray-900">拾序</h1>
-      <p class="text-lg text-gray-500 font-light leading-relaxed max-w-xl mx-auto">
-        借一纸塔罗，拾起生活时序
-      </p>
-      <div class="mt-12 flex justify-center gap-8">
-        <a href="#intro" class="text-sm text-gray-500 hover:text-gray-900 transition-colors duration-300">向下探索</a>
+      <div class="w-28 h-28 mx-auto mb-6 flex items-center justify-center">
+        <img src="https://i.postimg.cc/4N6Rgtg6/shi-xu-APP-tu-biao.png" alt="拾序APP图标" class="w-28 h-28 object-contain" />
+      </div>
+      <h1 class="text-3xl md:text-4xl font-medium tracking-tight mb-2 text-gray-900">拾序</h1>
+      <p class="text-[10px] text-gray-400 text-right mb-4">// UI作品展示网页</p>
+      <p id="typewriter-text" class="typewriter text-sm text-gray-500 font-light leading-relaxed max-w-xl mx-auto inline-block"></p>
+      <div class="mt-24 flex justify-center">
+        <a href="#intro" class="text-gray-400 hover:text-gray-600 transition-colors duration-300 text-xs tracking-[0.2em] leading-relaxed text-center block">
+          • • ┈┈ ๑ ⋅ ⋯ ˚₊‧꒰ა 𓂋 ໒꒱ ‧₊˚ ⋯ ⋅ ๑ ┈┈ • •
+        </a>
       </div>
     </div>
   </section>
 
-  <section id="intro" class="py-24 px-6">
+  <section id="intro" class="pt-0 pb-10 px-6">
     <div class="max-w-6xl mx-auto">
-      <h2 class="text-2xl font-light tracking-wide mb-12">About Me</h2>
-      <div class="flex flex-col md:flex-row items-center gap-12 justify-between">
-        <div class="w-40">
-          <div class="aspect-[3/4] bg-gray-200 overflow-hidden">
-            <img src="" alt="自我介绍照片" class="w-full h-full object-cover" />
-            <!-- 替换为你的自我介绍照片URL -->
+      <h2 class="text-2xl font-light tracking-wide mb-6">About Me</h2>
+      <div class="flex flex-col md:flex-row items-center gap-8 justify-between">
+        <div class="w-28">
+          <div class="aspect-[3/4] bg-white overflow-hidden border border-gray-300 shadow-lg">
+            <img src="https://i.postimg.cc/x8pKc5BG/F2975F4A-59D7-4FF6-999F-A8283241E44E.jpg" alt="自我介绍照片" class="w-full h-full object-cover" />
           </div>
         </div>
-        <div class="space-y-4">
-          <div class="flex items-center gap-4">
-            <span class="text-gray-500 text-sm w-24">姓名：</span>
-            <span class="text-gray-900">王芊芊</span>
+        <div class="space-y-2">
+          <div class="flex items-center gap-3">
+            <span class="text-gray-500 text-xs w-20">姓名：</span>
+            <span class="text-gray-900 text-xs">王芊芊</span>
           </div>
-          <div class="flex items-center gap-4">
-            <span class="text-gray-500 text-sm w-24">年龄：</span>
-            <span class="text-gray-900">20</span>
+          <div class="flex items-center gap-3">
+            <span class="text-gray-500 text-xs w-20">年龄：</span>
+            <span class="text-gray-900 text-xs">20</span>
           </div>
-          <div class="flex items-center gap-4">
-            <span class="text-gray-500 text-sm w-24">专业：</span>
-            <span class="text-gray-900">视觉传达设计</span>
+          <div class="flex items-center gap-3">
+            <span class="text-gray-500 text-xs w-20">专业：</span>
+            <span class="text-gray-900 text-xs">视觉传达设计</span>
           </div>
-          <div class="flex items-center gap-4">
-            <span class="text-gray-500 text-sm w-24">Tel：</span>
-            <span class="text-gray-900">15559010940</span>
+          <div class="flex items-center gap-3">
+            <span class="text-gray-500 text-xs w-20">Tel：</span>
+            <span class="text-gray-900 text-xs">15559010940</span>
           </div>
-          <div class="flex items-center gap-4">
-            <span class="text-gray-500 text-sm w-24">E-mail：</span>
-            <span class="text-gray-900">2442988873@qq.com</span>
+          <div class="flex items-center gap-3">
+            <span class="text-gray-500 text-xs w-20">E-mail：</span>
+            <span class="text-gray-900 text-xs">2442988873@qq.com</span>
           </div>
-          <div class="flex items-center gap-4">
-            <span class="text-gray-500 text-sm w-24">技能：</span>
-            <span class="text-gray-900">AI PS</span>
+          <div class="flex items-center gap-3">
+            <span class="text-gray-500 text-xs w-20">技能：</span>
+            <span class="text-gray-900 text-xs">AI、PS、VS Code</span>
           </div>
         </div>
-        <div class="mt-8 max-w-2xl">
-          <p class="text-gray-500 text-sm leading-relaxed">
+        <div class="mt-2 max-w-2xl">
+          <p class="text-gray-500 text-xs leading-normal">
             <span class="text-gray-700 font-medium">自我评述：</span>
             在自身专业的知识和软件都熟练掌握的前提下，自学CSS编程，懂得一些前端基础代码，做过一些网页的消息气泡和界面CSS美化。
           </p>
         </div>
       </div>
+      <div class="mt-16 flex justify-center">
+        <a href="#concept" class="text-gray-400 hover:text-gray-600 transition-colors duration-300 text-xs tracking-[0.2em] leading-relaxed text-center block">
+          • • ┈┈ ๑ ⋅ ⋯ ˚₊‧꒰ა 𓂋 ໒꒱ ‧₊˚ ⋯ ⋅ ๑ ┈┈ • •
+        </a>
+      </div>
     </div>
   </section>
 
-  <section id="icon" class="py-24 px-6">
+  <section id="concept" class="pt-8 pb-16 px-6">
     <div class="max-w-6xl mx-auto">
       <div class="text-center mb-16">
-        <h2 class="text-2xl font-light tracking-wide mb-4">APP图标</h2>
+        <h2 class="text-2xl font-light tracking-wide mb-4 text-gray-900">设计理念</h2>
         <div class="w-12 h-px bg-gray-300 mx-auto"></div>
       </div>
-      <div class="flex justify-center">
-        <div class="w-40 h-40 bg-gray-200 rounded-3xl flex items-center justify-center">
-          <img src="" alt="App图标" class="w-32 h-32 object-contain" />
-          <!-- 替换为你的App图标URL -->
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="concept" class="py-24 px-6 bg-gray-900">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center mb-16">
-        <h2 class="text-2xl font-light tracking-wide mb-4 text-white">设计理念</h2>
-        <div class="w-12 h-px bg-gray-700 mx-auto"></div>
-      </div>
       <div class="max-w-2xl mx-auto">
-        <p class="text-gray-400 text-lg leading-relaxed text-center">
-          拾序，意为整理秩序。在信息爆炸的时代，我们致力于通过简洁的设计语言，帮助用户在繁杂中找到秩序，享受轻松愉悦的使用体验。
+        <p class="text-gray-500 text-sm leading-relaxed text-center">
+          以时序为尺，收纳日常细碎；借塔罗为笺，安放起伏心绪。<br>
+          黑白极简的干净界面，一边打理生活秩序，一边寄存精神温柔，让忙碌与自愈，各有归处。
         </p>
       </div>
     </div>
   </section>
 
-  <section id="framework" class="py-24 px-6">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center mb-16">
-        <h2 class="text-2xl font-light tracking-wide mb-4">功能框架</h2>
+  <section id="framework" class="pt-0 pb-10 px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-2xl font-light tracking-wide mb-4">功能架构</h2>
         <div class="w-12 h-px bg-gray-300 mx-auto"></div>
       </div>
-      <div class="grid md:grid-cols-4 gap-6">
-        <div class="bg-white p-8 border border-gray-200 text-center">
-          <div class="w-16 h-16 bg-gray-200 mx-auto mb-4 rounded-lg flex items-center justify-center">
-            <span class="text-gray-500 text-xl">01</span>
+      <div class="flex flex-col items-center gap-4 scale-90">
+        <!-- Top row: 首页 + 塔罗牌 -->
+        <div class="flex items-center gap-6 w-full justify-center">
+          <!-- 首页 -->
+          <div class="flex items-center gap-2">
+            <div class="flex flex-col items-end gap-0.5 relative pr-3">
+              <div class="absolute right-0 top-0 bottom-0 w-px bg-gray-300"></div>
+              <span class="text-[11px] text-gray-400 whitespace-nowrap">日历</span>
+              <span class="text-[11px] text-gray-400 whitespace-nowrap">日程规划</span>
+              <span class="text-[11px] text-gray-400 whitespace-nowrap">底部导航栏</span>
+              <span class="text-[11px] text-gray-400 whitespace-nowrap">添加行程</span>
+            </div>
+            <div class="bg-gray-900 text-white px-4 py-1.5 text-[11px] font-medium whitespace-nowrap">首页</div>
           </div>
-          <h3 class="text-sm font-medium mb-2">核心功能</h3>
-          <p class="text-gray-500 text-xs">任务管理与日程规划</p>
+          <!-- 连线 -->
+          <div class="w-12 h-px bg-gray-300"></div>
+          <!-- 塔罗牌 -->
+          <div class="flex items-center gap-2">
+            <div class="bg-gray-900 text-white px-4 py-1.5 text-[11px] font-medium whitespace-nowrap">塔罗牌</div>
+            <div class="flex flex-col items-start gap-0.5 relative pl-3">
+              <div class="absolute left-0 top-0 bottom-0 w-px bg-gray-300"></div>
+              <span class="text-[11px] text-gray-400 whitespace-nowrap">抽取卡牌</span>
+              <span class="text-[11px] text-gray-400 whitespace-nowrap">解读牌面</span>
+              <span class="text-[11px] text-gray-400 whitespace-nowrap">记录感受</span>
+            </div>
+          </div>
         </div>
-        <div class="bg-white p-8 border border-gray-200 text-center">
-          <div class="w-16 h-16 bg-gray-200 mx-auto mb-4 rounded-lg flex items-center justify-center">
-            <span class="text-gray-500 text-xl">02</span>
+        <!-- Center: 功能架构 -->
+        <div class="bg-gray-900 text-white px-8 py-2 text-[11px] font-medium whitespace-nowrap">功能架构</div>
+        <!-- Bottom row: 消息 + 我的 -->
+        <div class="flex items-center gap-6 w-full justify-center">
+          <!-- 消息 -->
+          <div class="flex items-center gap-2">
+            <div class="flex flex-col items-end gap-0.5 relative pr-3">
+              <div class="absolute right-0 top-0 bottom-0 w-px bg-gray-300"></div>
+              <span class="text-[11px] text-gray-400 whitespace-nowrap">消息列表</span>
+              <span class="text-[11px] text-gray-400 whitespace-nowrap">聊天界面</span>
+              <span class="text-[11px] text-gray-400 whitespace-nowrap">可添加行程</span>
+            </div>
+            <div class="bg-gray-900 text-white px-4 py-1.5 text-[11px] font-medium whitespace-nowrap">消息</div>
           </div>
-          <h3 class="text-sm font-medium mb-2">数据统计</h3>
-          <p class="text-gray-500 text-xs">可视化进度与成果</p>
-        </div>
-        <div class="bg-white p-8 border border-gray-200 text-center">
-          <div class="w-16 h-16 bg-gray-200 mx-auto mb-4 rounded-lg flex items-center justify-center">
-            <span class="text-gray-500 text-xl">03</span>
+          <!-- 连线 -->
+          <div class="w-12 h-px bg-gray-300"></div>
+          <!-- 我的 -->
+          <div class="flex items-center gap-2">
+            <div class="bg-gray-900 text-white px-4 py-1.5 text-[11px] font-medium whitespace-nowrap">我的</div>
+            <div class="flex flex-col items-start gap-0.5 relative pl-3">
+              <div class="absolute left-0 top-0 bottom-0 w-px bg-gray-300"></div>
+              <span class="text-[11px] text-gray-400 whitespace-nowrap">星卜存档</span>
+              <span class="text-[11px] text-gray-400 whitespace-nowrap">心绪收纳</span>
+              <span class="text-[11px] text-gray-400 whitespace-nowrap">番茄时序</span>
+              <span class="text-[11px] text-gray-400 whitespace-nowrap">心情记录</span>
+            </div>
           </div>
-          <h3 class="text-sm font-medium mb-2">社交协作</h3>
-          <p class="text-gray-500 text-xs">团队共享与互动</p>
-        </div>
-        <div class="bg-white p-8 border border-gray-200 text-center">
-          <div class="w-16 h-16 bg-gray-200 mx-auto mb-4 rounded-lg flex items-center justify-center">
-            <span class="text-gray-500 text-xl">04</span>
-          </div>
-          <h3 class="text-sm font-medium mb-2">个性化</h3>
-          <p class="text-gray-500 text-xs">主题定制与偏好设置</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="keywords" class="py-24 px-6">
+  <section id="keywords" class="pt-4 pb-20 px-6">
     <div class="max-w-6xl mx-auto">
       <div class="text-center mb-16">
         <h2 class="text-2xl font-light tracking-wide mb-4">产品关键词</h2>
         <div class="w-12 h-px bg-gray-300 mx-auto"></div>
       </div>
-      <div class="flex flex-wrap justify-center gap-4">
-        <span class="px-6 py-2 bg-gray-200 text-gray-600 text-sm">简洁</span>
-        <span class="px-6 py-2 bg-gray-200 text-gray-600 text-sm">高效</span>
-        <span class="px-6 py-2 bg-gray-200 text-gray-600 text-sm">优雅</span>
-        <span class="px-6 py-2 bg-gray-200 text-gray-600 text-sm">易用</span>
-        <span class="px-6 py-2 bg-gray-200 text-gray-600 text-sm">专注</span>
-        <span class="px-6 py-2 bg-gray-200 text-gray-600 text-sm">可靠</span>
+      <div class="relative h-40 max-w-3xl mx-auto">
+        <span class="absolute left-[5%] top-[10%] px-8 py-1.5 border border-gray-900 rounded-[50%] text-gray-600 text-sm" style="transform: rotate(-8deg); animation: breathe 3s ease-in-out infinite;">高效</span>
+        <span class="absolute left-[55%] top-[5%] px-8 py-1.5 border border-gray-900 rounded-[50%] text-gray-600 text-sm" style="transform: rotate(5deg); animation: breathe 4s ease-in-out infinite 0.5s;">专注</span>
+        <span class="absolute left-[25%] top-[45%] px-8 py-1.5 border border-gray-900 rounded-[50%] text-gray-600 text-sm" style="transform: rotate(-3deg); animation: breathe 3.5s ease-in-out infinite 1s;">简洁</span>
+        <span class="absolute left-[70%] top-[50%] px-8 py-1.5 border border-gray-900 rounded-[50%] text-gray-600 text-sm" style="transform: rotate(6deg); animation: breathe 4.5s ease-in-out infinite 1.5s;">轻便</span>
+        <span class="absolute left-[10%] top-[75%] px-8 py-1.5 border border-gray-900 rounded-[50%] text-gray-600 text-sm" style="transform: rotate(-4deg); animation: breathe 3.2s ease-in-out infinite 0.8s;">塔罗牌</span>
+        <span class="absolute left-[50%] top-[80%] px-8 py-1.5 border border-gray-900 rounded-[50%] text-gray-600 text-sm" style="transform: rotate(3deg); animation: breathe 3.8s ease-in-out infinite 2s;">情绪</span>
       </div>
     </div>
   </section>
@@ -199,114 +236,100 @@
   <section id="features" class="py-24 px-6 bg-gray-900">
     <div class="max-w-6xl mx-auto">
       <div class="text-center mb-16">
-        <h2 class="text-2xl font-light tracking-wide mb-4 text-white">主要卖点</h2>
+        <h2 class="text-2xl font-light tracking-wide mb-4 text-white">核心功能</h2>
         <div class="w-12 h-px bg-gray-700 mx-auto"></div>
       </div>
-      <div class="grid md:grid-cols-3 gap-8">
-        <div class="group">
-          <div class="aspect-[9/16] bg-gray-800 overflow-hidden mb-4">
-            <img src="" alt="卖点1" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
-            <!-- 替换为卖点1图片URL -->
+      <div class="flex justify-center items-start gap-10">
+        <div class="group w-96 text-center">
+          <div class="overflow-hidden mb-3">
+            <img src="https://i.postimg.cc/J0J0mnrK/tu-pian7.png" alt="解析牌面" class="w-full h-auto group-hover:scale-[1.02] transition-transform duration-500" />
           </div>
-          <h3 class="text-white text-sm font-medium">卖点一</h3>
+          <h3 class="text-gray-400 text-xs">解析牌面</h3>
         </div>
-        <div class="group">
-          <div class="aspect-[9/16] bg-gray-800 overflow-hidden mb-4">
-            <img src="" alt="卖点2" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
-            <!-- 替换为卖点2图片URL -->
+        <div class="group w-96 mt-[-4rem] text-center">
+          <div class="overflow-hidden mb-3">
+            <img src="https://i.postimg.cc/wTgg3FFn/tu-pian6.png" alt="抽取塔罗" class="w-full h-auto group-hover:scale-[1.02] transition-transform duration-500" />
           </div>
-          <h3 class="text-white text-sm font-medium">卖点二</h3>
+          <h3 class="text-gray-400 text-xs">抽取塔罗</h3>
         </div>
-        <div class="group">
-          <div class="aspect-[9/16] bg-gray-800 overflow-hidden mb-4">
-            <img src="" alt="卖点3" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
-            <!-- 替换为卖点3图片URL -->
+        <div class="group w-96 text-center">
+          <div class="overflow-hidden mb-3">
+            <img src="https://i.postimg.cc/BZcGWHsR/tu-pian5.png" alt="星卜存档" class="w-full h-auto group-hover:scale-[1.02] transition-transform duration-500" />
           </div>
-          <h3 class="text-white text-sm font-medium">卖点三</h3>
+          <h3 class="text-gray-400 text-xs">星卜存档</h3>
         </div>
       </div>
     </div>
   </section>
 
   <section id="screens" class="py-24 px-6">
-    <div class="max-w-6xl mx-auto">
+    <div class="max-w-5xl mx-auto">
       <div class="text-center mb-16">
         <h2 class="text-2xl font-light tracking-wide mb-4">其他页面展示</h2>
-        <div class="w-12 h-px bg-gray-300 mx-auto"></div>
       </div>
-      <div class="grid md:grid-cols-4 gap-6">
-        <div class="group">
-          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
-            <img src="" alt="页面1" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
-            <!-- 替换为页面1图片URL -->
+      <div class="flex flex-col gap-8">
+        <!-- Row 1: 上 下 上 -->
+        <div class="flex justify-center gap-8 items-start">
+          <div class="group w-64 mt-0">
+            <div class="overflow-hidden">
+              <img src="https://i.postimg.cc/T3b9SqvT/tu-pian1.png" alt="主页面" class="w-full h-auto group-hover:scale-[1.02] transition-transform duration-500" />
+            </div>
+          </div>
+          <div class="group w-64 mt-16">
+            <div class="overflow-hidden">
+              <img src="https://i.postimg.cc/vBT6RbxN/tu-pian4.png" alt="页面2" class="w-full h-auto group-hover:scale-[1.02] transition-transform duration-500" />
+            </div>
+          </div>
+          <div class="group w-64 mt-0">
+            <div class="overflow-hidden">
+              <img src="https://i.postimg.cc/c1KXwNkh/tu-pian14.png" alt="碎言碎语" class="w-full h-auto group-hover:scale-[1.02] transition-transform duration-500" />
+            </div>
           </div>
         </div>
-        <div class="group">
-          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
-            <img src="" alt="页面2" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
-            <!-- 替换为页面2图片URL -->
+        <!-- Row 2: 下 上 下 -->
+        <div class="flex justify-center gap-8 items-start">
+          <div class="group w-64 mt-16">
+            <div class="overflow-hidden">
+              <img src="https://i.postimg.cc/3J5CG0DS/tu-pian9.png" alt="番茄专注" class="w-full h-auto group-hover:scale-[1.02] transition-transform duration-500" />
+            </div>
+          </div>
+          <div class="group w-64 mt-0">
+            <div class="overflow-hidden">
+              <img src="https://i.postimg.cc/5t6FTfCp/tu-pian10.png" alt="专注记录" class="w-full h-auto group-hover:scale-[1.02] transition-transform duration-500" />
+            </div>
+          </div>
+          <div class="group w-64 mt-16">
+            <div class="overflow-hidden">
+              <img src="https://i.postimg.cc/fRgVx1r0/tu-pian11.png" alt="情绪记录" class="w-full h-auto group-hover:scale-[1.02] transition-transform duration-500" />
+            </div>
           </div>
         </div>
-        <div class="group">
-          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
-            <img src="" alt="页面3" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
-            <!-- 替换为页面3图片URL -->
-          </div>
-        </div>
-        <div class="group">
-          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
-            <img src="" alt="页面4" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
-            <!-- 替换为页面4图片URL -->
-          </div>
-        </div>
-        <div class="group">
-          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
-            <img src="" alt="页面5" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
-            <!-- 替换为页面5图片URL -->
-          </div>
-        </div>
-        <div class="group">
-          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
-            <img src="" alt="页面6" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
-            <!-- 替换为页面6图片URL -->
-          </div>
-        </div>
-        <div class="group">
-          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
-            <img src="" alt="页面7" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
-            <!-- 替换为页面7图片URL -->
-          </div>
-        </div>
-        <div class="group">
-          <div class="aspect-[9/16] bg-gray-200 overflow-hidden">
-            <img src="" alt="页面8" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
-            <!-- 替换为页面8图片URL -->
-          </div>
-        </div>
+      </div>
+      <div class="mt-24 flex justify-center">
+        <span class="text-gray-400 text-xs tracking-[0.2em] leading-relaxed text-center block">
+          • • ┈┈ ๑ ⋅ ⋯ ˚₊‧꒰ა 𓂋 ໒꒱ ‧₊˚ ⋯ ⋅ ๑ ┈┈ • •
+        </span>
       </div>
     </div>
   </section>
 
-  <footer class="py-16 px-6 border-t border-gray-200">
+  <footer class="pt-4 pb-16 px-6">
     <div class="max-w-6xl mx-auto text-center">
-      <h3 class="text-xl font-medium mb-8">联系方式</h3>
-      <div class="space-y-4">
-        <div class="flex items-center justify-center gap-3">
-          <span class="text-gray-500 text-sm">QQ:</span>
-          <button onclick="copyText('2442988873')" class="text-gray-900 text-sm hover:text-gray-600 transition-colors cursor-pointer">2442988873</button>
-        </div>
-        <div class="flex items-center justify-center gap-3">
-          <span class="text-gray-500 text-sm">邮箱:</span>
-          <button onclick="copyText('2442988873@qq.com')" class="text-gray-900 text-sm hover:text-gray-600 transition-colors cursor-pointer">2442988873@qq.com</button>
-        </div>
-        <div class="flex items-center justify-center gap-3">
-          <span class="text-gray-500 text-sm">电话:</span>
-          <button onclick="copyText('15559010940')" class="text-gray-900 text-sm hover:text-gray-600 transition-colors cursor-pointer">15559010940</button>
-        </div>
+      <h3 class="text-sm text-gray-500 mb-6">联系方式</h3>
+      <div class="flex justify-center gap-6">
+        <button onclick="copyText('2442988873')" class="text-gray-500 text-sm hover:text-gray-900 transition-colors cursor-pointer">QQ</button>
+        <button onclick="copyText('2442988873@qq.com')" class="text-gray-500 text-sm hover:text-gray-900 transition-colors cursor-pointer">E-mail</button>
+        <button onclick="copyText('15559010940')" class="text-gray-500 text-sm hover:text-gray-900 transition-colors cursor-pointer">Telephone</button>
+        <button onclick="copyText('15559010940')" class="text-gray-500 text-sm hover:text-gray-900 transition-colors cursor-pointer">微信</button>
       </div>
       <div class="mt-12 text-gray-500 text-sm">拾序 · 2026</div>
     </div>
   </footer>
+
+  <!-- Image Modal -->
+  <div id="imageModal" class="fixed inset-0 bg-black bg-opacity-90 z-50 hidden items-center justify-center cursor-pointer" onclick="closeModal()">
+    <img id="modalImage" src="" alt="放大图片" class="max-w-[90vw] max-h-[90vh] object-contain" />
+  </div>
 
   <script>
     function copyText(text) {
@@ -321,12 +344,66 @@
       });
     }
 
+    function openModal(src) {
+      var modal = document.getElementById('imageModal');
+      var modalImg = document.getElementById('modalImage');
+      modalImg.src = src;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      var modal = document.getElementById('imageModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Typewriter effect
+    function startTypewriter() {
+      var text = "借一纸塔罗，拾起生活时序";
+      var element = document.getElementById('typewriter-text');
+      var index = 0;
+      var isDeleting = false;
+      var speed = 150;
+
+      function type() {
+        if (!isDeleting) {
+          element.textContent = text.substring(0, index + 1);
+          index++;
+          if (index === text.length) {
+            setTimeout(function() {
+              isDeleting = true;
+              type();
+            }, 2000);
+            return;
+          }
+        } else {
+          element.textContent = text.substring(0, index - 1);
+          index--;
+          if (index === 0) {
+            isDeleting = false;
+          }
+        }
+        setTimeout(type, speed);
+      }
+      type();
+    }
+    startTypewriter();
+
     document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
       anchor.addEventListener('click', function (e) {
         e.preventDefault();
         document.querySelector(this.getAttribute('href')).scrollIntoView({
           behavior: 'smooth',
         });
+      });
+    });
+
+    document.querySelectorAll('img').forEach((img) => {
+      img.style.cursor = 'pointer';
+      img.addEventListener('click', function(e) {
+        e.stopPropagation();
+        openModal(this.src);
       });
     });
   </script>
